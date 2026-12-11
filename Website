@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Markvy’s Banana Chips</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+<div class="wrap">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">🍌</span><span>Markvy’s</span></a>
+<nav aria-label="Main"><a href="#top">Home</a><a href="#about">About us</a><a href="#contact">Contact</a></nav>
+<a class="btn small" href="#contact">Order now</a>
+</div>
+</header>
+
+<main id="top">
+<div class="wrap">
+
+<div class="hero">
+<div>
+<h1>Markvy’s Banana Chips</h1>
+<p>Crispy, delicious and affordable snacks, made by yours truly. The classic treat everyone can enjoy.</p>
+<a class="btn" href="#contact">Order now</a>
+</div>
+<!-- papalit ng placeholder image src="images/hero.jpg"  -->
+<div class="heroimg" role="img" aria-label="Hero image placeholder for Markvy’s banana chips photo"> <img src="images/hero-section-img.png" alt=""></div>
+</div>
+
+<div class="info">
+<div>
+<h2>Hours</h2>
+<p id="hours">Monday to Saturday, 8:00 AM – 6:00 PM<br>Sunday, by message only</p>
+</div>
+<div class="pin">
+<div class="ico" aria-hidden="true">📍</div>    
+<div>
+<h2>Location</h2>
+<p><span>Purok Talabis Ibabang Iyam, Lucena City</span><br><a href="https://www.google.com/maps/search/?api=1&query=Talabis+Ibabang+Iyam+Lucena+City" target="_blank" rel="noopener">Open in Google Maps</a></p>
+</div>
+</div>
+</div>
+
+<!-- <div class="cta"><a class="btn" href="#menu">View products</a></div> -->
+
+<section id="menu">
+<div class="menu">
+<div>
+<h2 class="t">Products</h2>
+<div class="filters" role="group" aria-label="Filter flavors">
+<input type="radio" name="flavor" id="f-all" checked><label for="f-all">All</label>
+<input type="radio" name="flavor" id="f-cheese"><label for="f-cheese">Cheese</label>
+<input type="radio" name="flavor" id="f-bbq"><label for="f-bbq">BBQ</label>
+<input type="radio" name="flavor" id="f-sour"><label for="f-sour">Sour cream</label>
+</div>
+<div class="grid">
+<!-- paltan rin itong placeholder image "images/your-photo.jpg" -->
+<article class="prod" data-f="cheese" style="--c:#e79a1e">
+    <div class="shot">
+        <img src="images/cheese only.jpg" alt="Markvy's Cheese banana chips">
+    </div>
+    <div class="body">
+        <h3>Cheese flavor</h3>
+        <p>Banana chips coated with cheese powder that makes them sweet and battles with a bit of saltiness.</p>
+    </div>
+</article>
+
+<article class="prod" data-f="bbq" style="--c:#d9463a">
+    <div class="shot">
+        <img src="images/bbq sauce.jpg" alt="Markvy's BBQ banana chips">
+    </div>
+    <div class="body">
+        <h3>BBQ flavor</h3>
+        <p>Banana chips coated with barbecue powder that enhances the saltiness.</p>
+    </div>
+</article>
+
+<article class="prod" data-f="sour" style="--c:#4e9a3a">
+    <div class="shot">
+        <img src="images/sour cream.jpg" alt="Markvy's Sour Cream banana chips">
+    </div>
+    <div class="body">
+        <h3>Sour cream flavor</h3>
+        <p>Takes banana chips to the next level by making it sour.</p>
+    </div>
+</article>
+
+</div>
+</div>
+<aside class="feature">
+<h3>Made at home, packed fresh</h3>
+<p>Every bag is sliced, fried and sealed by Mark and Hervy, so you get the same crunch each time.</p>
+<a class="btn small" href="#contact">Order now</a>
+</aside>
+</div>
+</section>
+
+<section id="location">
+<h2 class="t center">Location</h2>
+<div class="map"><svg viewBox="0 0 700 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map showing Purok Talabis Ibabang Iyam in Lucena City"><rect width="700" height="340" fill="#18284a"/><rect x="60" y="40" width="100" height="80" fill="#1f5d63"/><g stroke="#3b5483" stroke-width="3" fill="none"><path d="M0 140H280M0 230H250M0 300H320M60 0V340M130 0V340M200 0V340M460 0V340M540 0V340M620 0V340M440 90H700M450 210H700M500 280H700"/></g><path d="M300 0C330 80 390 120 365 190S335 290 385 340H445C405 280 435 220 445 180 465 110 385 60 365 0Z" fill="#0a1730"/><g fill="#cdd7ee" font-size="13" font-family="sans-serif"><text x="66" y="132">Habito Street</text><text x="470" y="84">Zamora St</text><text x="470" y="204">Quezon Ave</text><text x="20" y="36">Quezon National High School</text></g><g transform="translate(400 150)"><circle r="12" fill="#e5483c" class="ring"/><circle r="12" fill="#e5483c"/><circle r="4" fill="#fff"/></g><text x="418" y="146" fill="#fff" font-size="14" font-weight="700" font-family="sans-serif">Purok Talabis Ibabang Iyam</text></svg></div>
+<p class="center">We are located at <span>Purok Talabis Ibabang Iyam, Lucena City</span>.</p>
+<p class="center"><a class="btn small" href="https://www.google.com/maps/search/?api=1&query=Talabis+Ibabang+Iyam+Lucena+City" target="_blank" rel="noopener">Open in Google Maps</a></p>
+</section>
+
+<section id="about">
+    <div class="about">
+
+        <div class="crest">
+            <img src="images/big logo.png" alt="Markvy's Banana Chips">
+        </div>
+
+        <div>
+            <h2 class="t">About us</h2>
+            <p>Markvy’s Banana Chips is a business created by Mark and Hervy, a working student and entrepreneur who built the whole thing from home so every product feels and tastes home-made.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="gallery">
+
+    <div class="photos">
+
+        <div class="photo">
+            <img src="images/product images(nakahiga).jpg" alt="Fresh batches of Markvy's banana chips packed at home">
+        </div>
+
+        <div class="photo box">
+            <img src="images/product image(nakabox).jpg" alt="Box of Markvy's banana chip pouches ready for delivery">
+        </div>
+
+    </div>
+
+    <p class="lead">
+        The whole idea is to create an affordable yet tasty snack with multiple flavors,
+        so people never get tired of eating the same product. Everyone can enjoy our banana chips.
+    </p>
+
+</section>
+
+<section id="contact">
+<div class="contact">
+<div>
+<h2 class="t">Contact us</h2>
+<form action="mailto:hervyobciana26@gmail.com?subject=Message%20from%20the%20website" method="post" enctype="text/plain">
+<label for="n">Name</label><input id="n" name="Name" required>
+<label for="e">Email</label><input id="e" name="Email" type="email" required>
+<label for="m">Message</label><textarea id="m" name="Message" required></textarea>
+<button class="btn" type="submit">Send message</button>
+
+</form>
+</div>
+<!--patama/edit nalang ng links at number dito -->
+<div class="details">
+<div class="row"><h3>Contact number</h3><a href="tel:09911498094">0991 149 8094</a></div>
+<div class="row"><h3>Facebook</h3><a href="https://www.facebook.com/profile.php?id=61594422653411" target="_blank" rel="noopener">Vy Obciana</a></div>
+<div class="row"><h3>Email</h3><a href="mailto:hervyobciana26@gmail.com">hervyobciana26@gmail.com</a></div>
+</div>
+</div>
+</section>
+</div>
+</main>
+
+<footer>
+<div class="wrap">
+<span>✉ <span>hervyobciana26@gmail.com</span></span>
+<span>⌂ <span>Brgy. Talabis, Lucena City</span></span>
+<span>✆ <span>0991 149 8094</span></span>
+</div>
+</footer>
+
+</body>
+</html>
